@@ -1,6 +1,6 @@
 # Valkalie Bot — Privacy Policy & Terms of Service
 
-**Effective date:** 28 December 2026
+**Effective date:** 29 December 2026
 **Contact:** Discord user `hoyorai` · Support server: https://discord.gg/GXPgH3AZCe
 
 Valkalie is a multi-purpose Discord community management bot. This page explains what data Valkalie collects, why it collects it, who else processes it, how long it is kept, and how you can opt out or have it deleted.
@@ -55,7 +55,7 @@ Valkalie is a multi-purpose Discord community management bot. This page explains
 - **Explore page votes:** when you vote for a server, Valkalie stores your user ID and the time, so each account can vote once per server per day. Votes count for 30 days. No one else can see who voted.
 - **Guest play:** you can play the web games (Starfall and Werewolf Global) without signing in. Valkalie then stores only the name you choose, a random guest ID and a scrambled (hashed) copy of a guest cookie, for 30 days. Guests get no statistics and no Shard. Other players in the room see your name. Guest chat in Werewolf Global is filtered, can be reported, and exists only while the room is open. Choosing a guest name that impersonates someone or is abusive is not allowed.
 - **Shard (💠, formerly stardust ✨ ละอองดาว):** your stardust balance, your daily check-in streak and the date of your last check-in, every change to your balance (the amount, the reason such as a check-in, a game or a vote, and the time), and the card customizations and themes you unlocked with it. See section 5.
-- **Error reports and logs:** if a command fails, the developer receives a private report with your username, the server name, the command, and technical error details. The bot's own log files also contain user and server IDs and names; the daily log files are deleted automatically after 14 days, and only the developer team can read them.
+- **Error reports and logs:** if a command fails, the developer receives a private report with your username, the server name, the command, and technical error details. The bot's own log files also contain user and server IDs and names; the daily log files are deleted automatically after 14 days, and only the developer team can read them. Errors and log lines are also sent to Sentry (section 3).
 
 ### What we do NOT store
 - **The text of your messages,** except in member history (section 1) on Tier 2 servers that turn it on and choose to keep message text. Everywhere else, message content is read in memory only (section 2) and is never written to disk. The other exceptions are the domain of a link that the security system blocks and the blocked word that the word filter finds. Both are kept in that server's security log. In servers that turn on the message log, recent messages are held in memory for a limited time, and the text of a deleted or edited message is posted to that server's staff log channel.
@@ -103,6 +103,7 @@ Valkalie sends data to the following services only to provide the feature listed
 | **Tailscale Funnel** | Incoming Ko-fi payment notifications and traffic to the Valkalie web panel | Make them reachable from the internet |
 | **SlipOK** | Bank-transfer slip images sent with `/donate_slip` or `/billing` | Check that a slip is genuine |
 | **Ko-fi** | Nothing is sent by Valkalie. When you pay on Ko-fi, Ko-fi sends Valkalie your Ko-fi display name, the amount and currency, your message, and your email address. Valkalie keeps the display name and amount, the message only if the payment could not be matched to a wallet, and a one-way hash of the email (never the email itself) to match later monthly Ko-fi payments to your wallet. | Top up Vlk with a card or PayPal |
+| **Sentry** | Errors and log lines from the bot and the web panel. These can include user and server IDs and names, and command names. Passwords, access tokens, sign-in links, cookies, IP addresses and web form contents are left out or removed before sending. | Find and fix errors |
 | **Top.gg** | Total number of servers Valkalie is in | Bot listing |
 
 We do not sell user data. We do not share it with anyone else unless you explicitly agree or the law requires it.
@@ -233,7 +234,7 @@ Wallet balances, the history of every wallet change, and each server's plan and 
 | Global werewolf ban list | Until the developer removes the ban |
 | Server join dates, stats-card settings, server settings, XP, forms, game results, donations, and other records | Until a server admin removes them, you ask us to delete them, or the developer removes the server's data |
 | Error reports | Until the developer clears them |
-| Bot log files | Daily log files: deleted automatically after 14 days. The console log of the current and previous run: replaced when the bot restarts, or until the developer clears it |
+| Bot log files | Daily log files: deleted automatically after 14 days. The console log of the current and previous run: replaced when the bot restarts, or until the developer clears it. Copies sent to Sentry are deleted automatically by Sentry when its retention period ends. |
 | Server reviews | Until you delete your review, or the server's data is removed. Deleting a review also deletes the copy Valkalie posted in the server's channel; copies already sent by direct message stay there. After you delete it, Valkalie keeps your user ID, whether an admin had hidden it, and the time of the last notification, so the same review cannot be used to send repeated notifications. |
 | Server reports | 180 days. Older reports are removed the next time someone reports that server. The message sent to the developer stays in the developer's Discord messages. |
 | Explore page votes | Counted for 30 days. Older votes are removed the next time someone votes for that server, or when the server's data is removed. |
