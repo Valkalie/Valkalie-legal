@@ -1,6 +1,6 @@
 # Valkalie Bot — Privacy Policy & Terms of Service
 
-**Effective date:** 29 December 2026
+**Effective date:** 2 January 2027
 **Contact:** Discord user `hoyorai` · Support server: https://discord.gg/GXPgH3AZCe
 
 Valkalie is a multi-purpose Discord community management bot. This page explains what data Valkalie collects, why it collects it, who else processes it, how long it is kept, and how you can opt out or have it deleted.
@@ -19,6 +19,7 @@ Valkalie is a multi-purpose Discord community management bot. This page explains
 - **Member history (only on Tier 2 servers whose owner or an Administrator turns it on; off by default):** for moderation, Valkalie keeps a per-member history for that server: when each member joined and left (account age, the invite link used if the Invite Tracker knows it, whether they left, were kicked or were banned, by whom, and the roles they had when they left); the messages they send (channel, time, attachment file names, and, when the server keeps message text, the text itself), which of their messages were edited (the text before and after) or deleted (and whether they, Valkalie or a moderator deleted it, from the audit log); each time they join and leave a voice channel; nickname and username changes; roles they gained or lost and who changed them; timeouts and bans; settings they changed on the Valkalie web panel; and changes they made to the server through Discord as shown in the audit log (for example editing a channel or a role). Messages from bots and webhooks are not kept. The server's owner, Administrators and people they give access to can view and search this history on the web panel; when someone opens a member's history, that is recorded in the server's web-panel change history. It is deleted automatically after the period the server chooses (30, 90 or 180 days), when the server's admins delete it, and within about an hour after Valkalie leaves the server.
 - A backup of the server's channel and role structure (names, permissions, positions). Valkalie uses it to restore the server after a raid or nuke. It never includes message content.
 - **Images used in embeds.** When an admin adds an image to an embed, Valkalie downloads it and re-uploads a copy to a private channel the bot owns, so the image keeps working after Discord's links expire. The original image URL is stored with the copy.
+- **Stats-card background pictures.** When you set a background picture for your stats card, from a link or from your device, Valkalie downloads it, resizes it, and keeps the resized copy on the developer's own server with your card settings. The original link is not kept. For a picture link from Discord that has expired, Valkalie asks Discord for a new link so it can save the copy. Your card, including the picture, can be seen by people who can see your stats card. Background links set before 2 January 2027 are converted in the same way.
 - **Embed share codes (only when an admin creates one).** When an admin presses 🔗 แชร์โค้ด on an embed, Valkalie stores a copy of that embed under a short code so admins of other servers can import it with `/embed import`. The copy contains the embed's content and settings (including the IDs of roles and channels its buttons use) and is updated each time the admin shares again. The admin can revoke the code at any time, and deleting the embed deletes its code.
 - **Server page (every server that uses Valkalie):** each server has its own page on the web panel. A private page can be opened only by signed-in members of that server. A public page can be opened by anyone and appears on the Explore page. If a public page has no invite link, Valkalie creates a permanent one in a channel everyone can see and tells the server's admins in the settings.
 - **Explore page (every server whose admins make its page public; a server that is already public on Discord through Server Discovery or a vanity invite link starts public until an admin changes it):** the categories the admin picks, when the server was listed, and the weekly hall-of-fame results. Rankings use server totals only: how many different members chatted, how many members joined, voice hours, and votes. They never show who did what. Valkalie also records **promotion purchases** (server, buyer, days, Vlk, start and end) and **Partner status** (when it was given and which developer gave it).
@@ -65,7 +66,7 @@ Valkalie is a multi-purpose Discord community management bot. This page explains
 - Your bank account details, card numbers, or Ko-fi/PayPal login. Card and PayPal payments are handled entirely by Ko-fi.
 
 ### Where data is stored
-All data is stored in databases on the developer's own server. No outside database or cloud-storage provider is used. The only exception is embed images, which are kept as files in a Discord channel the bot owns.
+All data is stored in databases and files on the developer's own server. No outside database or cloud-storage provider is used. The only exception is embed images, which are kept as files in a Discord channel the bot owns.
 
 ---
 
@@ -140,7 +141,7 @@ If you do not want to appear on the leaderboard, contact us (section 9).
 - The server owner gets a DM before the free period or Tier 2 ends, and when the server stops.
 
 ### What Vlk is
-Vlk is Valkalie's own credit. You use it to buy plans, card themes and promotion.
+Vlk is Valkalie's own credit. You use it to buy plans, card themes, website themes and promotion.
 - **1 baht = 1 Vlk.** (Until 26 December 2026 the rate was 1 baht = 5 Vlk. Vlk that was already in wallets kept the same number.) The **minimum top-up is 20 baht** for each slip or Ko-fi payment. A payment under 20 baht is not added to your wallet. The developer is told about it and will contact you to return it. Larger top-ups get bonus Vlk: **10% extra from 100 baht** and **15% extra from 200 baht**. Bonus amounts may change, but Vlk you already have never changes.
 - Ways to top up: a bank transfer or PromptPay with the slip sent through `/billing`, or Ko-fi using your wallet code. Vlk can also come from codes the developer gives out.
 - Your wallet belongs to **you**, not to a server. You can use it for any server you are in.
@@ -149,6 +150,11 @@ Vlk is Valkalie's own credit. You use it to buy plans, card themes and promotion
 
 ### Card themes
 - Card themes change how your `/stats` card looks, including its colours and its layout. You buy a theme **once** with Vlk and can keep using it. Some themes are sold only for a limited time. If you bought one, you keep it after the sale ends.
+- **A theme purchase cannot be turned back into Vlk.**
+
+### Website themes
+- Website themes change how the Valkalie website looks for **you**, including the animation between pages. Other people still see the website in their own look. You buy a theme **once** with Vlk and can keep using it. You can try every theme on the whole website for free before you buy.
+- We store which themes you bought. Which one you are using now is saved only in your browser, so you choose it again on each device.
 - **A theme purchase cannot be turned back into Vlk.**
 
 ### Shard (💠, formerly stardust)
@@ -232,9 +238,11 @@ Wallet balances, the history of every wallet change, and each server's plan and 
 | Share hub items, uses and reports | Until the sharer or the developer deletes the item, or the server's data is removed. Copies already used in other servers stay in those servers. |
 | Global werewolf games and chat | In the bot's memory only, until about 15 minutes after the game ends or the bot restarts. Reported messages are sent to the developer and kept in the developer's Discord messages. |
 | Global werewolf ban list | Until the developer removes the ban |
+| Stats-card background pictures | Until you replace or remove the picture, or ask us to delete it. A picture whose card settings were deleted another way (for example with a server's data) is deleted about 31 days later. |
 | Server join dates, stats-card settings, server settings, XP, forms, game results, donations, and other records | Until a server admin removes them, you ask us to delete them, or the developer removes the server's data |
 | Error reports | Until the developer clears them |
 | Bot log files | Daily log files: deleted automatically after 14 days. The console log of the current and previous run: replaced when the bot restarts, or until the developer clears it. Copies sent to Sentry are deleted automatically by Sentry when its retention period ends. |
+| New Year wish event (Valkalie main server only) | The wish you typed is posted publicly with your name in a channel of that server. Valkalie deletes its own copy 30 days after the event ends; the posted message stays in the channel until the server's staff delete it, and you can ask them to. Your user ID, display name and any gift you received are kept as a record of gifts given, until you ask us to delete them or the developer removes the data. |
 | Server reviews | Until you delete your review, or the server's data is removed. Deleting a review also deletes the copy Valkalie posted in the server's channel; copies already sent by direct message stay there. After you delete it, Valkalie keeps your user ID, whether an admin had hidden it, and the time of the last notification, so the same review cannot be used to send repeated notifications. |
 | Server reports | 180 days. Older reports are removed the next time someone reports that server. The message sent to the developer stays in the developer's Discord messages. |
 | Explore page votes | Counted for 30 days. Older votes are removed the next time someone votes for that server, or when the server's data is removed. |
